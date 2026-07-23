@@ -1,5 +1,3 @@
-// I AM NOT DONE
-
 // Welcome to gorustlings! Each exercise has a small task for you to
 // complete. Run the exercise runner to check your progress:
 //
@@ -12,5 +10,5 @@
 package hello
 
 func Greeting() string {
-	return "I'm not done yet"
+	return "Hello, gorustlings!"
 }
